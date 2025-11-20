@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Sitio Web Profesional</title>
+
+    <!-- ====== ESTILOS CSS ====== -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f3f3;
+        }
+
+        /* Encabezado */
+        header {
+            background: #0d47a1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Barra de navegación */
+        nav {
+            background: #1565c0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        /* Secciones */
+        section {
+            display: none;
+            padding: 40px;
+            background: white;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+        }
+
+        section.activo {
+            display: block;
+        }
+
+        h2 {
+            color: #0d47a1;
+        }
+
+        footer {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+
+    <!-- ====== SCRIPT PARA CAMBIAR ENTRE PAGINAS ====== -->
+    <script>
+        function mostrar(pagina) {
+            document.querySelectorAll("section").forEach(sec => {
+                sec.classList.remove("activo");
+            });
+            document.getElementById(pagina).classList.add("activo");
+        }
+    </script>
+
+</head>
+<body>
+
+    <!-- ====== ENCABEZADO ====== -->
+    <header>
+        <h1>Mi Sitio Web Profesional</h1>
+    </header>
+
+    <!-- ====== MENÚ DE NAVEGACIÓN ====== -->
+    <nav>
+        <a onclick="mostrar('inicio')">Inicio</a>
+        <a onclick="mostrar('servicios')">Servicios</a>
+        <a onclick="mostrar('contacto')">Contacto</a>
+    </nav>
+
+    <!-- ====== PAGINA INICIO ====== -->
+    <section id="inicio" class="activo">
+        <h2>Bienvenido a mi página</h2>
+        <p>
+            Esta es la página de inicio. Aquí puedes colocar información general, una presentación o bienvenida.
+        </p>
+        <p>
+            El diseño está hecho para que puedas editarlo fácilmente desde Visual Studio Code.
+        </p>
+    </section>
+
+    <!-- ====== PAGINA SERVICIOS ====== -->
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <p>
+            Ofrecemos creación de páginas web, diseño moderno y optimizado, así como soporte técnico.
+        </p>
+        <p>Este apartado lo puedes personalizar según lo que necesites.</p>
+    </section>
+
+    <!-- ====== PAGINA CONTACTO ====== -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Puedes comunicarte con nosotros por email:</p>
+        <p><strong>contacto@misitio.com</strong></p>
+    </section>
+
+    <!-- ====== PIE DE PÁGINA ====== -->
+    <footer>
+        © 2025 Mi Sitio Web — Todos los derechos reservados
+    </footer>
+
+</body>
+</html>
